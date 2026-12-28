@@ -15,7 +15,7 @@ I was learning FastAPI at the time, and I kept wondering: what if a server plugi
 In [atlantic_school](https://github.com/maxbaderishere/atlantic_school), student code runs in the student's own browser. Only the calls that touch the Minecraft world go to the server, so loops, math and logic never wait for the network.
 
 ```mermaid
-flowchart LR
+flowchart TD
     blocks[Block editor] -->|generates Python| worker
     ide[Python IDE] --> worker[Python in the browser]
     worker -->|world commands only| api[FastAPI]
