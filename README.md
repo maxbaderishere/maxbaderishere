@@ -23,6 +23,8 @@ flowchart TD
     plugin --> world[Minecraft world]
 ```
 
+[See the full architecture on Miro](https://miro.com/app/board/uXjVE_FKP3M=/)
+
 A few things I like about how it turned out:
 
 - **One pipeline, two editors.** The Scratch-like block editor generates Python, so it reuses everything already built for the Python IDE.
